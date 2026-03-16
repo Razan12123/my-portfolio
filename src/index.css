@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+@theme {
+  --color-bg-dark: #1B2431;
+  --color-text-dark: #1D2130;
+  --color-text-light: #FFFFFF;
+  --color-blue:#0C96E2;
+  --color-burple:#583FBC;
+  --color-dark-gray:#92929D;
+  --color-light-dray:#BEC0BF
+}
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+  
+}
